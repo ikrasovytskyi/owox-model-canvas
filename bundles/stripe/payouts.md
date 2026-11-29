@@ -46,7 +46,7 @@ sources:
 # Example Questions
 
 - When did each payout arrive at the bank, and which ones failed?
-- How many days pass between a charge's created date and the day its funds become available, from `balance transactions`?
+- How many days pass between a payout's `created` date and its `arrival_date`, for standard and for instant `method`?
 
 ## Joins
 
