@@ -20,7 +20,7 @@ sources:
 
 # Example Questions
 
-- Which days of the year are public holidays in the configured country?
+- Which days of last year were public holidays in the configured country?
 - How do daily orders on public holidays compare with the days around them?
 - Which holidays apply only in some regions and not nationwide?
 

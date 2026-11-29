@@ -36,6 +36,6 @@ sources:
 
 # Example Questions
 
-- Which holidays fall on a weekday next month?
-- How many holidays of each type does the country have in the year?
+- Which weekday holidays fell last month, and on which dates?
+- How many holidays of each type did the country have last year?
 - Which holidays are not nationwide, and what is their regional scope?
