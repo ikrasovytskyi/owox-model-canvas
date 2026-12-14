@@ -10,6 +10,7 @@ timestamp: 2026-11-23T12:03:43Z
 
 Generated 2026-11-23T12:03:43Z.
 
+- [E-Commerce Extended](./e-commerce-extended/index.md) — 20 concept(s)
 - [E-Commerce](./e-commerce/index.md) — 12 concept(s)
 - [E-commerce Subscription Store](./ecommerce-subscription-store/index.md) — 15 concept(s)
 - [Finance](./finance/index.md) — 8 concept(s)
@@ -18,6 +19,7 @@ Generated 2026-11-23T12:03:43Z.
 - [Healthcare](./healthcare/index.md) — 8 concept(s)
 - [Healthcare Clinic Attribution](./healthcare-clinic-attribution/index.md) — 14 concept(s)
 - [Healthcare Clinic Network](./healthcare-clinic-network/index.md) — 10 concept(s)
+- [HubSpot](./hubspot/index.md) — 20 concept(s)
 - [Marketing Leadgen](./marketing-leadgen/index.md) — 9 concept(s)
 - [Marketplace](./marketplace/index.md) — 8 concept(s)
 - [MeasureCamp](./measurecamp/index.md) — 11 concept(s)
@@ -25,6 +27,7 @@ Generated 2026-11-23T12:03:43Z.
 - [SaaS](./saas/index.md) — 10 concept(s)
 - [SEO](./seo/index.md) — 18 concept(s)
 - [Trading](./trading/index.md) — 8 concept(s)
+- [YouTube](./youtube/index.md) — 11 concept(s)
 
 ## Data sources
 
